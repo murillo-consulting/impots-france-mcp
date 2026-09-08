@@ -100,3 +100,7 @@ Pour déployer une instance, consulter [`infra/README.md`](infra/README.md). Tou
 Ces simulations ne remplacent ni une déclaration préremplie, ni un rescrit, ni un conseil personnalisé. Pour une décision importante, vérifier les textes applicables auprès de la DGFiP ou d’un professionnel qualifié.
 
 Projet distribué sous licence [MIT](LICENSE).
+
+## Architecture interactive
+
+[Carte Archify et sources vérifiées](docs/architecture/README.md).
